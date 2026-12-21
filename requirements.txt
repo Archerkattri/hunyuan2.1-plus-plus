@@ -43,7 +43,7 @@ pyyaml==6.0.2
 configargparse==1.7
 
 # Web Framework (for demo)
-gradio==6.30.0
+gradio==6.32.0
 fastapi==0.115.12
 uvicorn==0.34.3
 
